@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.toggle-btn{
+  @apply bg-purple-100 text-purple-500 py-1 px-4 cursor-pointer font-semibold text-lg 
+}
